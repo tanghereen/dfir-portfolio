@@ -1,0 +1,3 @@
+{"timestamp":"2026-12-08T16:59:58Z","record_id":1001,"host":"LAB-WIN","source":"synthetic-process","process_id":4172,"image":"browser.exe"}
+{"timestamp":"2026-12-08T17:00:01Z","record_id":1002,"host":"LAB-WIN","source":"synthetic-dns","process_id":4172,"query":"portal.example","answer":"203.0.113.25"}
+{"timestamp":"2026-12-08T17:00:05Z","record_id":1003,"host":"LAB-WIN","source":"synthetic-connection","process_id":4172,"src_ip":"192.0.2.10","dest_ip":"203.0.113.25"}

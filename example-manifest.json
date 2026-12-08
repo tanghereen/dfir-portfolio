@@ -1,0 +1,4 @@
+{
+  "day-one": {"eve": "example.eve.jsonl", "labels": {"100": false, "200": true}},
+  "day-two": {"eve": "example-b.eve.jsonl", "labels": {"300": false, "400": true}}
+}

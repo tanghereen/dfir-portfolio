@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-09T08:00:01Z","event_type":"tls","flow_id":300,"tls":{"sni":"status.example"}}
+{"timestamp":"2026-12-09T08:00:02Z","event_type":"alert","flow_id":400,"alert":{"signature":"Synthetic review exercise"}}
+{"timestamp":"2026-12-09T08:00:03Z","event_type":"http","flow_id":400,"http":{"hostname":"review.example"}}
+{"timestamp":"2026-12-09T08:00:04Z","event_type":"flow","flow_id":500}
